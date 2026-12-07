@@ -1,0 +1,33 @@
+
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECHNOVA | Mock Test</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/mocktest.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">TECH<span>NOVA</span><b>.</b></a><button class="menu-btn" aria-label="Toggle navigation">☰</button>
+    <nav class="nav"><a href="index.html">Home</a><a href="topics.html">Topics</a><a href="questions.html">Questions</a><a href="mcq.html">MCQs</a><a class="active" href="mocktest.html">Mock Test</a><a href="resources.html">Resources</a></nav>
+  </header>
+  <main class="container page-main">
+    <div class="page-intro"><p class="eyebrow">SIMULATE THE REAL THING</p><h1>Mock <span>interview test.</span></h1><p>Try this short practice test and check your result at the end.</p></div>
+    <section class="test-panel glass">
+      <div class="test-meta"><div><p class="eyebrow">GENERAL TECHNICAL</p><h2>Practice assessment</h2></div><div class="timer"><small>TIME LEFT</small><strong id="timer">02:00</strong></div></div>
+      <div class="test-progress"><span id="testProgress"></span></div>
+      <div id="testArea">
+        <p class="question-number" id="questionNumber">QUESTION 01 / 05</p>
+        <h3 id="testQuestion">Press start to begin your test.</h3>
+        <div id="testOptions" class="test-options"></div>
+        <div class="test-controls"><button class="btn" id="startTest" type="button">Start test ↗</button><button class="btn secondary" id="nextQuestion" type="button" disabled>Next question →</button></div>
+      </div>
+      <div id="testResult" class="result-box" aria-live="polite"></div>
+    </section>
+    <p class="small-note">This is a sample practice test for learning purposes, not an official assessment.</p>
+  </main>
+  <footer class="footer"><a class="logo" href="index.html">TECH<span>NOVA</span><b>.</b></a><p>Learn • Practice • Perform</p><small>© 2026 TECHNOVA. Student web development project.</small></footer>
+</body>
+</html>

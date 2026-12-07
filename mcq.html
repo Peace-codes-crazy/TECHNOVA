@@ -1,0 +1,53 @@
+
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECHNOVA | MCQ Practice</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">TECH<span>NOVA</span><b>.</b></a><button class="menu-btn" aria-label="Toggle navigation">☰</button>
+    <nav class="nav"><a href="index.html">Home</a><a href="topics.html">Topics</a><a href="questions.html">Questions</a><a class="active" href="mcq.html">MCQs</a><a href="mocktest.html">Mock Test</a><a href="resources.html">Resources</a></nav>
+  </header>
+  <main class="container page-main">
+    <div class="page-intro"><p class="eyebrow">TEST YOUR KNOWLEDGE</p><h1>Quick <span>MCQ practice.</span></h1><p>Pick the correct option. Your score updates when you check your answers.</p></div>
+    <section class="quiz-panel glass">
+      <div class="quiz-top"><span class="eyebrow">BEGINNER LEVEL</span><span class="count-label">05 QUESTIONS</span></div>
+      <form id="mcqForm">
+        <fieldset class="mcq-question"><legend>01. Which data structure follows FIFO?</legend>
+          <label class="option"><input type="radio" name="q1" value="a"> Stack</label>
+          <label class="option"><input type="radio" name="q1" value="b"> Queue</label>
+          <label class="option"><input type="radio" name="q1" value="c"> Tree</label>
+        </fieldset>
+        <fieldset class="mcq-question"><legend>02. Which language is mainly used to style web pages?</legend>
+          <label class="option"><input type="radio" name="q2" value="a"> HTML</label>
+          <label class="option"><input type="radio" name="q2" value="b"> JavaScript</label>
+          <label class="option"><input type="radio" name="q2" value="c"> CSS</label>
+        </fieldset>
+        <fieldset class="mcq-question"><legend>03. Which SQL command retrieves data?</legend>
+          <label class="option"><input type="radio" name="q3" value="a"> SELECT</label>
+          <label class="option"><input type="radio" name="q3" value="b"> DELETE</label>
+          <label class="option"><input type="radio" name="q3" value="c"> UPDATE</label>
+        </fieldset>
+        <fieldset class="mcq-question"><legend>04. What does CPU stand for?</legend>
+          <label class="option"><input type="radio" name="q4" value="a"> Computer Personal Unit</label>
+          <label class="option"><input type="radio" name="q4" value="b"> Central Processing Unit</label>
+          <label class="option"><input type="radio" name="q4" value="c"> Control Program Utility</label>
+        </fieldset>
+        <fieldset class="mcq-question"><legend>05. Which symbol starts a single-line comment in JavaScript?</legend>
+          <label class="option"><input type="radio" name="q5" value="a"> &lt;!--</label>
+          <label class="option"><input type="radio" name="q5" value="b"> ##</label>
+          <label class="option"><input type="radio" name="q5" value="c"> //</label>
+        </fieldset>
+        <button class="btn" type="submit">Check my score ↗</button>
+      </form>
+      <div id="mcqResult" class="result-box" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer class="footer"><a class="logo" href="index.html">TECH<span>NOVA</span><b>.</b></a><p>Learn • Practice • Perform</p><small>© 2026 TECHNOVA. Student web development project.</small></footer>
+</body>
+</html>

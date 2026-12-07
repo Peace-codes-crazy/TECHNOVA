@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<questions>
+  <question topic="C PROGRAMMING">
+    <title>What is a pointer in C?</title>
+    <answer>A pointer is a variable that stores the memory address of another variable.</answer>
+  </question>
+  <question topic="C++">
+    <title>What is object-oriented programming?</title>
+    <answer>Object-oriented programming is a way of writing programs using classes and objects. It supports ideas such as inheritance, encapsulation and polymorphism.</answer>
+  </question>
+  <question topic="JAVA">
+    <title>What is the JVM?</title>
+    <answer>The Java Virtual Machine runs Java bytecode and helps Java programs work on different platforms.</answer>
+  </question>
+  <question topic="DATA STRUCTURES">
+    <title>What is the difference between a stack and a queue?</title>
+    <answer>A stack follows Last In First Out (LIFO), while a queue follows First In First Out (FIFO).</answer>
+  </question>
+  <question topic="DBMS">
+    <title>What is a primary key?</title>
+    <answer>A primary key is a field, or a group of fields, that uniquely identifies each record in a database table.</answer>
+  </question>
+  <question topic="OPERATING SYSTEMS">
+    <title>What is a process?</title>
+    <answer>A process is a program that is currently being executed by the operating system.</answer>
+  </question>
+  <question topic="NETWORKS">
+    <title>What is the purpose of DNS?</title>
+    <answer>DNS translates a human-readable domain name into an IP address that computers use to find servers.</answer>
+  </question>
+</questions>
