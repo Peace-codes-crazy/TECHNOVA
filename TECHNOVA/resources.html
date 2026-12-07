@@ -1,0 +1,35 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECHNOVA | Resources & Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">TECH<span>NOVA</span><b>.</b></a><button class="menu-btn" aria-label="Toggle navigation">☰</button>
+    <nav class="nav"><a href="index.html">Home</a><a href="topics.html">Topics</a><a href="questions.html">Questions</a><a href="mcq.html">MCQs</a><a href="mocktest.html">Mock Test</a><a class="active" href="resources.html">Resources</a></nav>
+  </header>
+  <main class="container page-main">
+    <div class="page-intro"><p class="eyebrow">KEEP LEARNING</p><h1>Useful <span>resources.</span></h1><p>A simple roadmap and helpful links to guide your preparation.</p></div>
+    <section class="resource-grid">
+      <article class="resource-card glass"><span class="resource-no">01</span><h2>Learn the basics</h2><p>Understand programming fundamentals and practice writing small programs.</p><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs ↗</a></article>
+      <article class="resource-card glass"><span class="resource-no">02</span><h2>Practice problems</h2><p>Solve coding problems regularly and learn from the solutions.</p><a href="https://www.geeksforgeeks.org/" target="_blank" rel="noopener">GeeksforGeeks ↗</a></article>
+      <article class="resource-card glass"><span class="resource-no">03</span><h2>Build projects</h2><p>Apply concepts by creating small websites and programming projects.</p><a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a></article>
+    </section>
+    <section class="contact-section">
+      <div><p class="eyebrow">GET IN TOUCH</p><h2>Send us your <span>feedback.</span></h2><p>Have a suggestion or found something to improve? Share it using this form.</p><div class="contact-detail"><b>TECHNOVA</b><small>Technical Interview Preparation Website</small></div></div>
+      <form id="contactForm" class="contact-form glass" novalidate>
+        <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="name@example.com" required>
+        <label for="message">Your message</label><textarea id="message" name="message" rows="4" placeholder="Write your feedback..." required></textarea>
+        <button class="btn" type="submit">Submit feedback ↗</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="footer"><a class="logo" href="index.html">TECH<span>NOVA</span><b>.</b></a><p>Learn • Practice • Perform</p><small>© 2026 TECHNOVA. Student web development project.</small></footer>
+</body>
+</html>

@@ -1,0 +1,25 @@
+
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECHNOVA | Interview Questions</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/questions.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">TECH<span>NOVA</span><b>.</b></a><button class="menu-btn" aria-label="Toggle navigation">☰</button>
+    <nav class="nav"><a href="index.html">Home</a><a href="topics.html">Topics</a><a class="active" href="questions.html">Questions</a><a href="mcq.html">MCQs</a><a href="mocktest.html">Mock Test</a><a href="resources.html">Resources</a></nav>
+  </header>
+  <main class="container page-main">
+    <div class="page-intro"><p class="eyebrow">GET THE CONCEPT CLEAR</p><h1>Interview <span>questions.</span></h1><p>Search common technical questions and reveal short answers to revise quickly.</p></div>
+    <div class="search-wrap"><input id="questionSearch" type="search" placeholder="Search a question or keyword..." aria-label="Search questions"><span>⌕</span></div>
+    <div class="filter-row"><span class="eyebrow">QUESTION BANK</span><span id="questionCount" class="count-label">Loading questions...</span></div>
+    <div id="questionList" class="question-list"><p class="glass empty-state">Loading questions from the XML file...</p></div>
+    <p class="small-note">Questions are loaded from <code>data/questions.xml</code> using JavaScript.</p>
+  </main>
+  <footer class="footer"><a class="logo" href="index.html">TECH<span>NOVA</span><b>.</b></a><p>Learn • Practice • Perform</p><small>© 2026 TECHNOVA. Student web development project.</small></footer>
+</body>
+</html>
